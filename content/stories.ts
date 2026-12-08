@@ -28,6 +28,25 @@ export const durationLabel = (iso: string) => {
 
 export const allStories: Story[] = [
   {
+    // Steven recorded four reels with Sheila (2026-12-08) and has her permission. This is Reel 2, "The Only Brokerage
+    // That Didn't Say No": the most direct answer to "why KW" for a new agent. Other three transcribed in project files.
+    // Transcript from speech-to-text, lightly cleaned.
+    slug: "sheila-mitchell",
+    name: "Sheila Mitchell",
+    city: null, // TODO: Sheila's city
+    yearsInBusiness: null, // TODO: years licensed (another reel says about 8 when she became a coach; confirm)
+    persona: "new",
+    cameFrom: null,
+    result: "The only brokerage that didn’t see not driving as a limitation",
+    quote: "You shouldn’t consider anything else.",
+    video: "/media/story-sheila-mitchell.mp4",
+    poster: "/media/story-sheila-mitchell-poster.webp",
+    duration: "PT1M41S",
+    uploadDate: "2026-12-08",
+    transcript:
+      "Because I didn't want to be in business with people who saw my capabilities as limitations. I was doing property management and renting apartments, and I was like, oh, if I can sell an apartment, I can sell a house. So I decided to get my real estate license. I did not have a driver's license, and I had not had one since I was 17 years old. So I went through real estate school, and I interviewed a couple of different brokerages to find out where I could find success and support. And Keller Williams was the only one that did not see my ability to drive as a requirement. They did not see it as a limitation. I liked Keller Williams already because of the education factor and the support and the family feel of Keller Williams. But then when they didn't hesitate at all about my inability to drive, I was like, nope, done. What I didn't know was everything else about real estate that they don't teach you in real estate school. So, just like every other brand new agent, I got my first deal and I was like, woohoo. Oh crap. Because I didn't know what to do. But what I did do was I knocked on a couple of doors in the Keller Williams market center and I got help. Agents that didn't even know who I was, because it was so early in my career, stepped in and helped me with the paperwork. And my productivity coach at the time: I was calling him way after hours. He answered the phone and helped me through it. And I just felt the support and the education. So somebody approaches you and says, should I consider Keller Williams? What would you tell them? You shouldn't consider anything else. I'm Sheila Mitchell, and I chose Keller Williams, and that made all the difference.",
+  },
+  {
     slug: "rebecca-running",
     name: "Rebecca Running",
     city: null, // TODO: Rebecca's city

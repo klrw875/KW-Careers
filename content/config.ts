@@ -129,6 +129,13 @@ export const testimonials: Testimonial[] = [
     persona: ["new"],
   },
   {
+    quote: "Somebody asks, should I consider Keller Williams? You shouldn’t consider anything else.",
+    name: "Sheila Mitchell",
+    detail: "On the help she got as a brand-new agent",
+    photo: "/media/story-sheila-mitchell-portrait.webp",
+    persona: ["new"],
+  },
+  {
     quote: "There couldn’t be a bigger culture of sharing than what we have.",
     name: "Dave Nelson",
     detail: "Leads the Nelson Group",
