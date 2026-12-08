@@ -13,6 +13,7 @@ V="scale=540:960:force_original_aspect_ratio=increase,crop=540:960"
 H="scale=960:540:force_original_aspect_ratio=increase,crop=960:540"
 enc "Rebecca Running Testimonial.mp4" story-rebecca-running "crop=604:1074:658:3,scale=540:960" 25
 enc "Allison Youngstrom Testimonial.mp4" story-allison-youngstrom "crop=604:1074:658:3,scale=540:960" 26
+enc "Reel2_The_Only_Brokerage_That_Didnt_Say_No.mp4" story-sheila-mitchell "scale=540:960" 26
 enc "They Saw More In Me - Karen.mov" story-karen "$V" 26
 enc "Real Estate Income Rollercoaster_ From Zero to Hero! (1).mp4" story-income-rollercoaster "$V" 26
 enc "Copy of Andrew Schneider v1.m4v" story-andrew-schneider "$H" 27
