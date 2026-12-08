@@ -15,7 +15,7 @@ export function CityPage({ slug }: { slug: (typeof cities)[number]["slug"] }) {
   const mapQuery = encodeURIComponent(office.confirmed ? `${office.street}, ${office.city}, ID ${office.zip}` : `${c.city}, Idaho`);
   return (
     <>
-      <JsonLd data={[careerSchema(c.city), ...localBusinessSchemas().filter((s) => s.url.endsWith(slug)), ...(slug === "pocatello" ? [videoSchema(videos.pocatelloEvent)] : [])]} />
+      <JsonLd data={[careerSchema(c.city), ...localBusinessSchemas().filter((s) => s.url.endsWith(slug)), ...(slug === "pocatello" ? [videoSchema(videos.pocatelloEvent), videoSchema(videos.soupapalooza)] : [])]} />
       <PageHero eyebrow={`KW East Idaho · ${c.city}`} title={c.h1} intro={c.intro} image={c.heroImage} alt={slug === "idaho-falls" ? "The KW East Idaho office in Idaho Falls at sunset" : ""} />
       <ProofBar compact />
       <section className="py-16 md:py-24">
@@ -46,14 +46,19 @@ export function CityPage({ slug }: { slug: (typeof cities)[number]["slug"] }) {
       )}
       {slug === "pocatello" && (
         <section className="py-16 md:py-24">
-          <div className="wrap grid items-center gap-12 lg:grid-cols-[1fr_300px]">
+          <div className="wrap grid items-center gap-12 lg:grid-cols-[1fr_540px]">
             <div>
-              <SectionHead eyebrow="Pocatello community" title="Our Pocatello agents throw a great party." intro="Food, a bounce house and pony cart rides in the park: a client appreciation event put on by KW agents in Pocatello." />
+              <SectionHead eyebrow="Pocatello community" title="Our Pocatello agents throw a great party." intro="In summer, a client appreciation party in the park with food, a bounce house and pony cart rides. Every December, Soupapalooza at the Pocatello office: 15 homemade soups and handmade treats, with agents, title companies, lenders and other brokerages invited to celebrate the holidays." />
               <blockquote className="mt-8 border-l-4 border-kw-red pl-5 font-serif text-xl leading-snug md:text-2xl">“We do the soup party in the winter. We invite all of our clients, our friends, neighbors, and everybody talks about it for months.”</blockquote>
               <p className="mt-3 font-bold">Jesse Baeza <span className="font-normal text-kw-gray-medium">· KW agent in Pocatello</span></p>
             </div>
-            <div className="w-full max-w-[300px] justify-self-center">
-              <VideoPlayer {...videos.pocatelloEvent} vertical phoneFrame label="Pocatello client event · 2:15" />
+            <div className="grid w-full max-w-[540px] grid-cols-2 gap-4 justify-self-center sm:gap-6">
+              <div className="w-full">
+                <VideoPlayer {...videos.soupapalooza} vertical phoneFrame label="Soupapalooza 2026 · 1:09" />
+              </div>
+              <div className="w-full">
+                <VideoPlayer {...videos.pocatelloEvent} vertical phoneFrame label="Client party · 2:15" />
+              </div>
             </div>
           </div>
         </section>

@@ -16,7 +16,7 @@ export const metadata = pageMeta({
 export default function Page() {
   return (
     <>
-      <JsonLd data={[videoSchema(videos.skilledAgents), videoSchema(videos.redDay), videoSchema(videos.kwCares), videoSchema(videos.soupKitchen), videoSchema(videos.pocatelloEvent), ...stories.filter((s) => s.slug !== "rebecca-running").map(storyVideoSchema)]} />
+      <JsonLd data={[videoSchema(videos.skilledAgents), videoSchema(videos.redDay), videoSchema(videos.kwCares), videoSchema(videos.soupKitchen), videoSchema(videos.pocatelloEvent), videoSchema(videos.soupapalooza), ...stories.filter((s) => s.slug !== "rebecca-running").map(storyVideoSchema)]} />
       <div className="on-dark bg-black pt-12 text-white md:pt-16">
         <div className="wrap">
           <p className="eyebrow text-kw-gray">Agent stories</p>
@@ -38,6 +38,10 @@ export default function Page() {
           <div>
             <SectionHead eyebrow="Giving back" title="Idaho Falls Soup Kitchen." intro="Our agents spent a day cooking and serving a meal for neighbors who needed one. Tap the speaker for sound." />
             <div className="mt-8 aspect-[9/16] max-w-[300px]"><LoopVideo {...videos.soupKitchen} /></div>
+          </div>
+          <div>
+            <SectionHead eyebrow="Pocatello · every December" title="Soupapalooza." intro="15 homemade soups and a table of handmade treats. Our Pocatello office invites agents, title companies, lenders and other brokerages to celebrate the holidays together." />
+            <div className="mt-8 max-w-[300px]"><VideoPlayer {...videos.soupapalooza} vertical phoneFrame label="Soupapalooza 2026 · 1:09" /></div>
           </div>
         </div>
         <div className="wrap mt-16 grid gap-12 md:grid-cols-[1.6fr_1fr]">
