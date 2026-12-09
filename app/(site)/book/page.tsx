@@ -6,7 +6,7 @@ import { booking, leadOwner, leaders, marketCenter } from "@/content/config";
 
 export const metadata = pageMeta({
   title: "Book a Confidential Career Conversation",
-  description: "20 minutes with KW East Idaho leadership. Confidential. No pressure, no hard sell. Or call or text Debbie Richards at (208) 590-7653.",
+  description: "20 minutes with KW East Idaho leadership. Confidential. No pressure, no hard sell. Or call or text Debbie Richards at (208) 715-7653.",
   path: "/book",
   og: "og-lobby",
 });

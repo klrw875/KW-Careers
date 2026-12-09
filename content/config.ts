@@ -21,10 +21,10 @@ export const site = {
 export const leadOwner = {
   name: "Debbie Richards",
   firstName: "Debbie",
-  title: "Team Leader",
+  title: "CEO / Team Lead",
   email: "justcallDebbie@kw.com",
-  phone: "(208) 590-7653",
-  phoneE164: "+12085907653",
+  phone: "(208) 715-7653", // Steven, 2026-12-09 (was 590-7653)
+  phoneE164: "+12087157653",
   photo: "/media/debbie-richards.webp" as string | null, // 4:5 headshot from Steven, 2026-10-26 (source is 484x590; a larger original would look sharper)
 };
 
