@@ -263,6 +263,15 @@ export const videos = {
     uploadDate: "2026-10-24", // TODO: real event date
     description: "A client appreciation party in the park, put on by KW East Idaho’s Pocatello agents.",
   },
+  // Steven, 2026-12-08: annual December holiday party at the Pocatello office. Music montage, no speech.
+  soupapalooza: {
+    title: "Soupapalooza 2026 at KW Pocatello",
+    src: "/media/soupapalooza-2026.mp4",
+    poster: "/media/soupapalooza-2026-poster.webp",
+    duration: "PT1M9S",
+    uploadDate: "2026-12-08",
+    description: "Soupapalooza, the holiday party KW East Idaho holds every December at its Pocatello office: 15 homemade soups and handmade treats, with agents, title companies, lenders and agents from other brokerages invited.",
+  },
   skillshareTestimonials: {
     title: "What agents say about Skillshare",
     src: "/media/skillshare-testimonials.mp4",
