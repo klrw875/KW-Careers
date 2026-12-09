@@ -12,7 +12,7 @@ const night = new Date("2026-11-04T05:00:00Z");
 describe("booking confirmation email", () => {
   it("commits Debbie to a text within the hour during the day", () => {
     const body = bookingConfirmEmail(lead(), afternoon);
-    expect(body).toContain("I'll text you within the hour from (208) 590-7653");
+    expect(body).toContain("I'll text you within the hour from (208) 715-7653");
     expect(body).toContain("Your current brokerage won't hear about it from us.");
     expect(body).not.toMatch(/reply to this email|call or text me/i);
   });
@@ -22,7 +22,7 @@ describe("booking confirmation email", () => {
   });
 
   it("says the text already went out once Twilio is live", () => {
-    expect(bookingConfirmEmail(lead(), afternoon, true)).toContain("I just sent you a text from (208) 590-7653.");
+    expect(bookingConfirmEmail(lead(), afternoon, true)).toContain("I just sent you a text from (208) 715-7653.");
   });
 });
 
