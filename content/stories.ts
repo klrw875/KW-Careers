@@ -47,6 +47,26 @@ export const allStories: Story[] = [
       "Because I didn't want to be in business with people who saw my capabilities as limitations. I was doing property management and renting apartments, and I was like, oh, if I can sell an apartment, I can sell a house. So I decided to get my real estate license. I did not have a driver's license, and I had not had one since I was 17 years old. So I went through real estate school, and I interviewed a couple of different brokerages to find out where I could find success and support. And Keller Williams was the only one that did not see my ability to drive as a requirement. They did not see it as a limitation. I liked Keller Williams already because of the education factor and the support and the family feel of Keller Williams. But then when they didn't hesitate at all about my inability to drive, I was like, nope, done. What I didn't know was everything else about real estate that they don't teach you in real estate school. So, just like every other brand new agent, I got my first deal and I was like, woohoo. Oh crap. Because I didn't know what to do. But what I did do was I knocked on a couple of doors in the Keller Williams market center and I got help. Agents that didn't even know who I was, because it was so early in my career, stepped in and helped me with the paperwork. And my productivity coach at the time: I was calling him way after hours. He answered the phone and helped me through it. And I just felt the support and the education. So somebody approaches you and says, should I consider Keller Williams? What would you tell them? You shouldn't consider anything else. I'm Sheila Mitchell, and I chose Keller Williams, and that made all the difference.",
   },
   {
+    // Full "KW Hero Story" (Aug 2025). Matt is the agent in the earlier 48s "Income Rollercoaster" cut, which this
+    // replaces; that cut and the coaching-only cut stay in Steven's Drive for ads/social. Stats are from 2025.
+    // Transcript from Google Drive captions, lightly cleaned.
+    slug: "matt-hansen",
+    name: "Matt Hansen",
+    city: null, // TODO: Matt's city
+    yearsInBusiness: null, // TODO: years licensed
+    persona: "experienced",
+    cameFrom: null,
+    result: "16 homes in his first two years; about 25 by mid-2025, aiming for 50",
+    quote: "I had no idea how big the world could be, how fast it could grow.",
+    video: "/media/story-matt-hansen.mp4",
+    poster: "/media/story-matt-hansen-poster.webp",
+    duration: "PT1M56S",
+    uploadDate: "2025-08-07",
+    orientation: "horizontal",
+    transcript:
+      "Real estate income looks a lot like a roller coaster, and that's what the problem was. I was at the bottom of the income stream right there. But I took the chance and I did it, and now life is very different. I had no systems, and now I have systems. I have consistency. My first two years in real estate, I sold 16 houses, which was pretty decent. So far this year, I've sold about 25 houses. I had no idea how big the world could be, how fast it could grow. If I count up active pieces of business between listings that I have, buyers that are coming and some upcoming listings, I have 22 active pieces of business right now, but I'm shooting for 50 houses this year. They'll coach you for business, they coach you for life, they coach you for wealth. It is incredible. And it's accountability. Success leaves clues, right? For me it was using a GPS and a 4-1-1, getting the goal written down and using a system to get to the goal. That has changed everything. I love that on the cover of the MREA it says it's not about the money, it's about becoming the best you can be. And that's the thing: the income's definitely gone up, but beyond that, just being able to be a good dad, being very conscious of my time, being aware of having different roles within my business, and just working to be a good dude. It's awesome. For me, they're more about becoming a great total person, and they kind of show you what's possible. It can take you beyond what you thought you might be. So I would absolutely take a chance on yourself. I'm Matt Hansen, and I joined Keller Williams, and that made all the difference.",
+  },
+  {
     slug: "rebecca-running",
     name: "Rebecca Running",
     city: null, // TODO: Rebecca's city
@@ -217,23 +237,6 @@ export const allStories: Story[] = [
     nameConfirmed: false,
     transcript:
       "The leadership locally and nationally are unbelievable. I really believe that. It's the people here locally that had a vision for my future, and for where I could take my career, that was bigger than I even knew. It's like they gifted that to me: \"Hey, look at this mindset. Why haven't you thought about this for yourself?\" And they have a way of not just trying to sell you on it, but showing you how to do that. Start here, step one, step two, and showing you the way. So I'm like, OK, I can do this. I see the inspiration, and now I also have the roadmap. So that's been amazing. I seriously don't even know what I'd do without all that.",
-  },
-  {
-    slug: "income-rollercoaster",
-    name: "KW East Idaho agent", // TODO: agent's name (not said in the video)
-    city: null, // TODO
-    yearsInBusiness: null, // TODO
-    persona: "experienced",
-    cameFrom: null,
-    result: "16 homes in his first two years; about 25 so far this year",
-    quote: "I had no idea how big the world could be, how fast it could grow.",
-    video: "/media/story-income-rollercoaster.mp4",
-    poster: "/media/story-income-rollercoaster-poster.webp",
-    duration: "PT48S",
-    uploadDate: "2026-10-24", // TODO
-    nameConfirmed: false,
-    transcript:
-      "Real estate income looks a lot like a roller coaster, and that's what the problem was. I was at the bottom of the income stream right there. But I took the chance and I did it, and now life is very different. I had no systems, and now I have systems. I have consistency. My first two years in real estate, I sold 16 houses, which was pretty decent. So far this year, I've sold about 25 houses. I had no idea how big the world could be, how fast it could grow. I count up active pieces of business between listings that I have, buyers that are coming and some upcoming listings: I have 22 active pieces of business right now. I'm shooting for 50 houses this year.",
   },
 ];
 
